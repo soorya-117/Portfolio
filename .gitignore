@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+.env.*
+assets-input
+my-details.md
+my-details*.md
+*.local
+.DS_Store
